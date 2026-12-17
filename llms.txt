@@ -1,0 +1,12 @@
+# Desktop Align (desktop-align)
+
+> Zero-dependency Windows desktop icon layout manager in pure C# (.NET Framework 4.x). Learns manual icon layouts, preserves left/right anchors and a centered top work row across monitor and DPI changes, and supports safe one-click undo.
+
+## Key Files
+- `README.md`: English overview, build command, and usage.
+- `README.zh-CN.md`: Simplified Chinese documentation.
+- `build.ps1`: Compiles `src/*.cs` with built-in Windows `csc.exe` (no Visual Studio or NuGet needed).
+- `src/LayoutPlanner.cs`: Deterministic primary-monitor grid solver with overflow and collision guards.
+- `src/LayoutLearner.cs`: Extracts left/right/bottom-anchored groups and top work row order from the user's manual desktop arrangement.
+- `src/DesktopShell.cs`: Windows Shell COM / Explorer ListView interop and DPI-aware grid measurement.
+- `src/PlannerTests.cs` & `src/LayoutLearningTests.cs`: 45 unit tests covering multi-monitor, DPI scaling (100%–200%), and layout learning round-trips.

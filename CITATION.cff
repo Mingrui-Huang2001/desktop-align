@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Desktop Align: Zero-Dependency Windows Desktop Icon Layout Manager"
+message: "If you use this tool or reference its layout algorithm, please cite it as below."
+type: software
+authors:
+  - given-names: Mingrui
+    family-names: Huang
+repository-code: "https://github.com/Mingrui-Huang2001/desktop-align"
+license: MIT
+keywords:
+  - windows
+  - desktop-icons
+  - dpi-scaling
+  - multi-monitor
+  - csharp
+  - winforms

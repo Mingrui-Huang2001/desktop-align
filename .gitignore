@@ -1,0 +1,11 @@
+# Personal runtime rules, desktop snapshots, backups, and local binary
+rules.json
+data/
+archive/
+align.exe
+AI交接说明.txt
+README.txt
+使用说明.txt
+*.bak
+.DS_Store
+Thumbs.db
